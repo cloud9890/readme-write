@@ -1,0 +1,21 @@
+{
+  "name": "cli-preview",
+  "preset": "wide",
+  "viewport": {
+    "width": 1600,
+    "height": 1000
+  },
+  "theme": "light",
+  "fullPage": false,
+  "selector": "#terminal",
+  "capturedAt": "2026-11-28T05:57:23.965Z",
+  "source": "local app",
+  "screenshot": "docs/assets/cli-preview.png",
+  "screenshotBytes": 28735,
+  "video": null,
+  "videoBytes": null,
+  "json": "docs/assets/cli-preview.json",
+  "consoleErrorCount": 0,
+  "pageErrorCount": 0,
+  "failedRequestCount": 0
+}
